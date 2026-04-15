@@ -2,8 +2,6 @@
 
 Stratagem is our research codebase for learning stronger and more transferable reasoning through self-play on zero-sum text games. The repository is built on top of the SPIRAL training framework, but its main focus is **our own method**: **Trajectory Advantage Modulation (TAM)** and the training workflow developed around it.
 
-This release is intentionally kept compact. It preserves the training and evaluation code that is directly useful for reproduction, while removing private notes, intermediate analysis scripts, temporary debugging utilities, and cluster-specific job wrappers.
-
 ## Overview
 
 Stratagem keeps the SPIRAL-style actor-learner self-play pipeline, then adds trajectory-level signals that can modulate learning according to the quality of the reasoning trajectory. In practical terms, the codebase supports two modes under a unified training pipeline:
@@ -27,13 +25,6 @@ This means the same repository can be used both to reproduce the SPIRAL-style ba
   Game and benchmark evaluation code.
 - `run.sh`
   Main training recipe used in this project.
-
-## What This Release Excludes
-
-- Private notes and idea documents.
-- Internal debug scripts and paper-writing utilities.
-- Temporary sample extraction scripts and coverage statistics.
-- Cluster-specific Slurm directives and hard-coded machine paths.
 
 
 ## Installation
@@ -196,7 +187,6 @@ bash evals/game/eval_sbatch.sh /path/to/model
 bash evals/benchmarks/eval_sbatch.sh /path/to/model
 ```
 
-The filenames keep the old `eval_sbatch.sh` naming for continuity, but the Slurm-specific content has been removed from this public release.
 
 ## Relation To SPIRAL
 
