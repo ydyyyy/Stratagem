@@ -1,0 +1,45 @@
+# ==========================================
+# Core Machine Learning & RL Frameworks
+# ==========================================
+torch==2.6.0
+torchaudio==2.6.0
+torchvision==0.21.0
+tensorflow==2.8.1
+ray==2.48.0
+
+# ==========================================
+# LLM & Training/Inference Acceleration
+# ==========================================
+transformers==4.51.3
+vllm==0.8.4
+deepspeed==0.16.8
+peft==0.17.1
+trl==0.9.4
+accelerate==1.11.0
+optimum==2.0.0
+flash_attn==2.7.4.post1
+outlines==0.1.11
+
+# ==========================================
+# DeepMind & RL Utilities
+# ==========================================
+absl-py==2.3.1
+dm-tree==0.1.9
+dm-launchpad==0.5.2
+
+# ==========================================
+# Data Processing & Metrics
+# ==========================================
+numpy==1.26.4
+scipy==1.15.3
+pandas==2.3.3
+datasets==2.16.1
+
+# ==========================================
+# Logging & API Utilities
+# ==========================================
+wandb==0.22.2
+tensorboard==2.8.0
+matplotlib==3.10.7
+tqdm==4.67.1
+openai==2.6.1
